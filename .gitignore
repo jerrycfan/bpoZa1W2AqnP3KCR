@@ -16,5 +16,5 @@ __pycache__/
 .env
 .env.*
 
-# Dataset (do not publish without permission)
-data/·
+# CatBoost training logs
+catboost_info/
